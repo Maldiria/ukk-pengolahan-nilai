@@ -1,4 +1,3 @@
-
 <?php
 // Memulai session untuk menyimpan data siswa sementara.
 session_start();
@@ -77,6 +76,28 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         exit;
     }
 }
+
+// Mengambil seluruh data siswa dari session.
+$siswa = $_SESSION['siswa'];
+
+// Menyiapkan variabel statistik.
+$total_siswa = count($siswa);
+$total_nilai = 0;
+
+// Melakukan perulangan untuk menghitung statistik.
+foreach ($siswa as $data) {
+
+    // Menambahkan total nilai seluruh siswa.
+    $total_nilai += $data['total'];
+
+    // Mengambil nilai setiap mata pelajaran.
+    $daftar_nilai = [
+        $data['matematika'],
+        $data['bahasa'],
+        $data['ipa']
+    ];
+}
+
 // Fungsi untuk menampilkan angka dengan dua angka desimal.
 function formatNilai($nilai) {
     return number_format($nilai, 2, '.', '');
