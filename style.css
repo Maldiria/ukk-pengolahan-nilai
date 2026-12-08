@@ -1,0 +1,429 @@
+
+/* ==============================
+   PENGATURAN DASAR
+============================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #212529;
+    line-height: 1.5;
+}
+
+/* ==============================
+   IDENTITAS SEKOLAH
+============================== */
+
+.school-header {
+    text-align: center;
+    background-color: white;
+    padding: 25px 15px;
+    border-bottom: 3px solid #212529;
+}
+
+.school-logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+.school-header h1 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.school-header h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.school-header p {
+    color: #6c757d;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   KONTEN UTAMA
+============================== */
+
+.main-container {
+    width: min(1100px, 92%);
+    margin: 30px auto;
+}
+
+.form-section {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    border-radius: 7px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 430px;
+}
+
+.card-header {
+    background-color: #198754;
+    color: white;
+    text-align: center;
+    padding: 12px 16px;
+}
+
+.card-header h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+
+/* ==============================
+   FORM INPUT
+============================== */
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    min-height: 40px;
+    padding: 9px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    background-color: white;
+    color: #212529;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus {
+    border-color: #75b798;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.15);
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 11px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #198754;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: #146c43;
+}
+
+
+/* ==============================
+   PESAN KESALAHAN
+============================== */
+
+.alert {
+    padding: 11px 13px;
+    margin-bottom: 16px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.alert-danger {
+    color: #842029;
+    background-color: #f8d7da;
+    border: 1px solid #f5c2c7;
+}
+
+
+/* ==============================
+   TABEL NILAI SISWA
+============================== */
+
+.table-section {
+    margin-top: 45px;
+}
+
+.section-title {
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.table-card {
+    padding: 15px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.student-table th,
+.student-table td {
+    padding: 11px 10px;
+    border: 1px solid #dee2e6;
+}
+
+.student-table thead {
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.student-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.student-table tbody tr:hover {
+    background-color: #e9f5ee;
+}
+
+.empty-message {
+    color: #6c757d;
+    padding: 20px !important;
+}
+
+
+/* ==============================
+   STATUS KELULUSAN
+============================== */
+
+.status-badge {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 5px;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-lulus {
+    background-color: #198754;
+}
+
+.status-tidak-lulus {
+    background-color: #dc3545;
+}
+
+
+/* ==============================
+   TOMBOL DETAIL
+============================== */
+
+.btn-detail {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 4px;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: background-color 0.2s;
+}
+
+.btn-detail:hover {
+    background-color: #0a58ca;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    margin-top: 50px;
+    padding: 16px 12px;
+    background-color: #198754;
+    color: white;
+    text-align: center;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   HALAMAN DETAIL SISWA
+============================== */
+
+.detail-container {
+    width: min(1100px, 92%);
+    margin: 50px auto;
+}
+
+.detail-card {
+    width: 100%;
+}
+
+.detail-card-header {
+    padding: 15px 20px;
+    background-color: #198754;
+    color: white;
+}
+
+.detail-card-header h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.detail-card-body {
+    padding: 22px;
+}
+
+.detail-table {
+    min-width: 720px;
+}
+
+.btn-back {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 9px 16px;
+    border-radius: 5px;
+    background-color: #6c757d;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.btn-back:hover {
+    background-color: #565e64;
+}
+
+
+/* ==============================
+   RESPONSIVE TABLET DAN HP
+============================== */
+
+@media (max-width: 768px) {
+
+    .navbar-container {
+        flex-wrap: wrap;
+        padding: 10px 0;
+    }
+
+    .navbar-toggle {
+        display: block;
+    }
+
+    .navbar-menu {
+        display: none;
+        width: 100%;
+    }
+
+    .navbar-menu.show {
+        display: block;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        padding-top: 8px;
+    }
+
+    .nav-link {
+        display: block;
+        padding: 9px 0;
+    }
+
+    .school-header h1 {
+        font-size: 18px;
+    }
+
+    .school-header h2 {
+        font-size: 15px;
+    }
+
+    .main-container {
+        width: 94%;
+        margin-top: 22px;
+    }
+
+    .table-section {
+        margin-top: 35px;
+    }
+
+    .table-card {
+        padding: 10px;
+    }
+
+    .detail-container {
+        width: 94%;
+        margin: 28px auto;
+    }
+
+    .detail-card-body {
+        padding: 15px;
+    }
+
+    .detail-card-header h1 {
+        font-size: 18px;
+    }
+}
+
+
+/* ==============================
+   RESPONSIVE HP KECIL
+============================== */
+
+@media (max-width: 480px) {
+
+    .navbar-brand {
+        font-size: 16px;
+    }
+
+    .school-header {
+        padding: 20px 12px;
+    }
+
+    .school-logo {
+        width: 75px;
+        height: 75px;
+    }
+
+    .school-header p {
+        font-size: 12px;
+    }
+
+    .card-body {
+        padding: 16px;
+    }
+
+    .section-title {
+        font-size: 18px;
+    }
+
+}
